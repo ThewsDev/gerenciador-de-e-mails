@@ -1,4 +1,4 @@
-# Dependências de desenvolvimento (desktop, apenas para testes de lógica).
+# Dependências de desenvolvimento
 kivy==2.3.0
 requests>=2.31
 certifi
