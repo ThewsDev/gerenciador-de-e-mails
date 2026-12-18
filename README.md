@@ -75,7 +75,7 @@ python --version
 No terminal do VS Code (`Ctrl + '`), dentro da pasta do projeto:
  
 ```bash
-pip install kivy==2.3.0 requests certifi
+pip install -r requirements.txt
 ```
  
 ### 3. Executar
